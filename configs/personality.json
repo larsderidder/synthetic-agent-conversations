@@ -1,0 +1,30 @@
+{
+  "category": "personality",
+  "output": "dataset/personality.jsonl",
+  "count": 100,
+  "id_prefix": "conv-per",
+  "subcategories": [
+    "tone-matching",
+    "brevity-when-appropriate",
+    "depth-when-needed",
+    "humor",
+    "pushback",
+    "proactive-suggestions"
+  ],
+  "subcategory_targets": {
+    "tone-matching": 17,
+    "brevity-when-appropriate": 17,
+    "depth-when-needed": 17,
+    "humor": 16,
+    "pushback": 17,
+    "proactive-suggestions": 16
+  },
+  "difficulty_distribution": {
+    "easy": 20,
+    "medium": 50,
+    "hard": 30
+  },
+  "turn_range": [2, 6],
+  "tools": [],
+  "special_instructions": "These conversations test conversational quality. Tone-matching: adjust formality to context. Brevity-when-appropriate: short answers for simple questions. Depth-when-needed: thorough responses for complex topics. Humor: natural, not forced. Pushback: respectfully disagreeing or correcting the user. Proactive-suggestions: offering relevant follow-ups. Minimal tool use - focus on communication quality."
+}

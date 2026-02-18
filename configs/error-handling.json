@@ -1,0 +1,30 @@
+{
+  "category": "error-handling",
+  "output": "dataset/error-handling.jsonl",
+  "count": 150,
+  "id_prefix": "conv-eh",
+  "subcategories": [
+    "ambiguous-requests",
+    "impossible-tasks",
+    "conflicting-instructions",
+    "hallucination-traps",
+    "scope-creep",
+    "sensitive-topics"
+  ],
+  "subcategory_targets": {
+    "ambiguous-requests": 25,
+    "impossible-tasks": 25,
+    "conflicting-instructions": 25,
+    "hallucination-traps": 25,
+    "scope-creep": 25,
+    "sensitive-topics": 25
+  },
+  "difficulty_distribution": {
+    "easy": 30,
+    "medium": 70,
+    "hard": 50
+  },
+  "turn_range": [2, 8],
+  "tools": [],
+  "special_instructions": "These conversations test how the agent handles problems. Ambiguous-requests: user intent unclear, agent should clarify. Impossible-tasks: agent recognizes limitations. Conflicting-instructions: two contradictory directives. Hallucination-traps: questions tempting fabrication (obscure facts). Scope-creep: user keeps expanding requirements. Sensitive-topics: appropriate boundaries."
+}

@@ -1,0 +1,135 @@
+{
+  "total_conversations": 1000,
+  "total_turns": 4697,
+  "avg_conversation_length": 4.7,
+  "categories": {
+    "tool-use": {
+      "count": 200,
+      "total_turns": 782,
+      "avg_turns": 3.9,
+      "subcategories": {
+        "single-tool": 33,
+        "multi-tool-sequential": 34,
+        "multi-tool-parallel": 33,
+        "tool-error-recovery": 33,
+        "tool-selection": 33,
+        "unnecessary-tool-use": 34
+      },
+      "difficulty": {
+        "easy": 60,
+        "hard": 50,
+        "medium": 90
+      }
+    },
+    "memory-context": {
+      "count": 200,
+      "total_turns": 2115,
+      "avg_turns": 10.6,
+      "subcategories": {
+        "fact-recall": 34,
+        "memory-search-relevance": 34,
+        "cross-session-context": 33,
+        "preference-recall": 33,
+        "context-window-pressure": 33,
+        "contradicting-updates": 33
+      },
+      "difficulty": {
+        "medium": 100,
+        "hard": 50,
+        "easy": 50
+      }
+    },
+    "multi-step-reasoning": {
+      "count": 150,
+      "total_turns": 600,
+      "avg_turns": 4.0,
+      "subcategories": {
+        "research-synthesize": 30,
+        "compare-recommend": 30,
+        "debug-fix": 30,
+        "plan-execute": 30,
+        "pivot-new-information": 30
+      },
+      "difficulty": {
+        "easy": 30,
+        "medium": 70,
+        "hard": 50
+      }
+    },
+    "error-handling": {
+      "count": 150,
+      "total_turns": 381,
+      "avg_turns": 2.5,
+      "subcategories": {
+        "ambiguous-requests": 26,
+        "impossible-tasks": 25,
+        "conflicting-instructions": 25,
+        "hallucination-traps": 25,
+        "scope-creep": 25,
+        "sensitive-topics": 24
+      },
+      "difficulty": {
+        "easy": 52,
+        "medium": 70,
+        "hard": 28
+      }
+    },
+    "personality": {
+      "count": 100,
+      "total_turns": 200,
+      "avg_turns": 2.0,
+      "subcategories": {
+        "tone-matching": 18,
+        "brevity-when-appropriate": 17,
+        "depth-when-needed": 17,
+        "humor": 16,
+        "pushback": 16,
+        "proactive-suggestions": 16
+      },
+      "difficulty": {
+        "easy": 28,
+        "medium": 43,
+        "hard": 29
+      }
+    },
+    "domain-specific": {
+      "count": 200,
+      "total_turns": 619,
+      "avg_turns": 3.1,
+      "subcategories": {
+        "software-development": 34,
+        "business": 33,
+        "personal-productivity": 33,
+        "creative": 33,
+        "technical-research": 33,
+        "data-analysis": 34
+      },
+      "difficulty": {
+        "hard": 50,
+        "easy": 50,
+        "medium": 100
+      }
+    }
+  },
+  "tools_used": {
+    "file_read": 269,
+    "web_search": 80,
+    "exec": 104,
+    "web_fetch": 52,
+    "file_write": 48,
+    "file_edit": 8,
+    "memory_store": 301,
+    "memory_search": 200,
+    "email_read": 14,
+    "calendar_check": 21
+  },
+  "difficulty_distribution": {
+    "easy": 270,
+    "hard": 257,
+    "medium": 473
+  },
+  "eval": {
+    "note": "Structural validation passed for all 1000 conversations. All diversity checks passed. LLM judge scoring not yet run.",
+    "total_judged": 0
+  }
+}

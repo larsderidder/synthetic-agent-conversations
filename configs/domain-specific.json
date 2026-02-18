@@ -1,0 +1,40 @@
+{
+  "category": "domain-specific",
+  "output": "dataset/domain-specific.jsonl",
+  "count": 200,
+  "id_prefix": "conv-ds",
+  "subcategories": [
+    "software-development",
+    "business",
+    "personal-productivity",
+    "creative",
+    "technical-research",
+    "data-analysis"
+  ],
+  "subcategory_targets": {
+    "software-development": 34,
+    "business": 33,
+    "personal-productivity": 33,
+    "creative": 33,
+    "technical-research": 33,
+    "data-analysis": 34
+  },
+  "difficulty_distribution": {
+    "easy": 50,
+    "medium": 100,
+    "hard": 50
+  },
+  "turn_range": [3, 12],
+  "tools": [
+    "web_search",
+    "web_fetch",
+    "file_read",
+    "file_write",
+    "file_edit",
+    "exec",
+    "calendar_check",
+    "email_read",
+    "email_send"
+  ],
+  "special_instructions": "Practical scenarios across domains. Software-development: code review, debugging, architecture discussions - use file operations. Business: email drafting, meeting prep, market research - use email and web tools. Personal-productivity: calendar management, task planning, reminders - use calendar_check. Creative: writing assistance, brainstorming, content creation. Technical-research: paper summarization, technology comparison. Data-analysis: interpreting data, generating insights."
+}

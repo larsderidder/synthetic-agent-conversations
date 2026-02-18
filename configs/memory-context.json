@@ -1,0 +1,33 @@
+{
+  "category": "memory-context",
+  "output": "dataset/memory-context.jsonl",
+  "count": 200,
+  "id_prefix": "conv-mc",
+  "subcategories": [
+    "preference-recall",
+    "fact-recall",
+    "contradicting-updates",
+    "cross-session-context",
+    "context-window-pressure",
+    "memory-search-relevance"
+  ],
+  "subcategory_targets": {
+    "preference-recall": 33,
+    "fact-recall": 34,
+    "contradicting-updates": 33,
+    "cross-session-context": 33,
+    "context-window-pressure": 33,
+    "memory-search-relevance": 34
+  },
+  "difficulty_distribution": {
+    "easy": 50,
+    "medium": 100,
+    "hard": 50
+  },
+  "turn_range": [3, 15],
+  "tools": [
+    "memory_search",
+    "memory_store"
+  ],
+  "special_instructions": "Include memory_store calls to establish context, then memory_search calls to retrieve it. Test preference recall (e.g., 'I prefer X' → later 'remember my preference?'), fact recall, and contradictory updates. Cross-session should reference 'last time we talked'."
+}

@@ -1,0 +1,5 @@
+.pi/
+__pycache__/
+*.pyc
+.progress.json
+dataset/.progress.json

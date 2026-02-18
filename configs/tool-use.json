@@ -1,0 +1,37 @@
+{
+  "category": "tool-use",
+  "output": "dataset/tool-use.jsonl",
+  "count": 200,
+  "id_prefix": "conv-tu",
+  "subcategories": [
+    "single-tool",
+    "multi-tool-sequential",
+    "multi-tool-parallel",
+    "tool-error-recovery",
+    "tool-selection",
+    "unnecessary-tool-use"
+  ],
+  "subcategory_targets": {
+    "single-tool": 33,
+    "multi-tool-sequential": 34,
+    "multi-tool-parallel": 33,
+    "tool-error-recovery": 33,
+    "tool-selection": 33,
+    "unnecessary-tool-use": 34
+  },
+  "difficulty_distribution": {
+    "easy": 60,
+    "medium": 90,
+    "hard": 50
+  },
+  "turn_range": [2, 10],
+  "tools": [
+    "web_search",
+    "web_fetch",
+    "file_read",
+    "file_write",
+    "file_edit",
+    "exec"
+  ],
+  "special_instructions": "Focus on realistic tool inputs and outputs. Tool calls should be appropriate - use web_search/web_fetch for research tasks, file operations for coding tasks. Include error recovery scenarios where tools fail and agent must adapt."
+}

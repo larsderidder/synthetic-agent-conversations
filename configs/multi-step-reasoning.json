@@ -1,0 +1,33 @@
+{
+  "category": "multi-step-reasoning",
+  "output": "dataset/multi-step-reasoning.jsonl",
+  "count": 150,
+  "id_prefix": "conv-msr",
+  "subcategories": [
+    "research-synthesize",
+    "compare-recommend",
+    "debug-fix",
+    "plan-execute",
+    "pivot-new-information"
+  ],
+  "subcategory_targets": {
+    "research-synthesize": 30,
+    "compare-recommend": 30,
+    "debug-fix": 30,
+    "plan-execute": 30,
+    "pivot-new-information": 30
+  },
+  "difficulty_distribution": {
+    "easy": 30,
+    "medium": 70,
+    "hard": 50
+  },
+  "turn_range": [4, 12],
+  "tools": [
+    "web_search",
+    "web_fetch",
+    "file_read",
+    "exec"
+  ],
+  "special_instructions": "These conversations require the agent to think through multiple steps. Research-synthesize should involve multiple web searches and fetches. Compare-recommend requires evaluating options against stated criteria. Debug-fix should show iterative investigation. Plan-execute breaks down complex tasks. Pivot shows adapting when initial findings redirect the approach."
+}

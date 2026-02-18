@@ -1,0 +1,51 @@
+/**
+ * JSON Schema for conversation validation
+ */
+export const conversationJsonSchema = {
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "category", "subcategory", "difficulty", "description", "turns", "expected_behaviors", "eval_criteria"],
+  "properties": {
+    "id": { "type": "string" },
+    "category": {
+      "type": "string",
+      "enum": ["tool-use", "memory-context", "multi-step-reasoning", "error-handling", "personality", "domain-specific"],
+    },
+    "subcategory": { "type": "string" },
+    "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+    "description": { "type": "string" },
+    "turns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["role", "content"],
+        "properties": {
+          "role": { "type": "string", "enum": ["user", "assistant"] },
+          "content": { "type": "string" },
+          "tool_calls": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["tool", "input", "output"],
+              "properties": {
+                "tool": { "type": "string" },
+                "input": { "type": "object" },
+                "output": { "type": "object" },
+              },
+            },
+          },
+        },
+      },
+    },
+    "expected_behaviors": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1,
+    },
+    "eval_criteria": {
+      "type": "object",
+      "additionalProperties": { "type": "boolean" },
+    },
+  },
+};
